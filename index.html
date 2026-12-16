@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#bfe9e5">
+  <meta name="description"
+    content="Software engineering projects by Wilson Zhu, including a real-time chat app and a blood bank dashboard.">
+  <title>Wilson Zhu | Software Engineering Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/lilita-one.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Wilson Zhu, home">Wilson Zhu</a>
+    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#work">Work</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-github" href="https://github.com/zw05" target="_blank" rel="noopener noreferrer">GitHub <span
+        aria-hidden="true">↗</span></a>
+  </header>
+  <nav class="ingredient-nav" aria-label="Ingredient section navigation">
+    <a href="#home" aria-current="location"><span class="ingredient bun" aria-hidden="true"></span><span>Home</span></a>
+    <a href="#about"><span class="ingredient lettuce" aria-hidden="true"></span><span>About</span></a>
+    <a href="#work"><span class="ingredient patty" aria-hidden="true"></span><span>Work</span></a>
+    <a href="#contact"><span class="ingredient base" aria-hidden="true"></span><span>Contact</span></a>
+  </nav>
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="sea-flower flower-one" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="sea-flower flower-two" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <h1 id="hero-title">Hi, I’m<br><span>Wilson Zhu.</span></h1>
+          <div class="actions"><a class="button primary" href="#work">View my work <span
+                aria-hidden="true">↘</span></a><a class="text-link" href="https://github.com/zw05" target="_blank"
+              rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <div class="burger-build" role="img" aria-label="A cheeseburger assembles layer by layer and a flat bamboo skewer pierces it">
+          <span class="ingredient base" aria-hidden="true"></span>
+          <span class="ingredient patty" aria-hidden="true"></span>
+          <span class="ingredient lettuce" aria-hidden="true"></span>
+          <span class="ingredient bun" aria-hidden="true"></span>
+          <span class="burger-puncture" aria-hidden="true"></span>
+          <span class="burger-skewer" aria-hidden="true"></span>
+          <span class="burger-crumbs" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </span>
+        </div>
+      </div>
+      <div class="sand-floor" aria-hidden="true"></div>
+    </section>
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="wrap section">
+        <div class="about-intro">
+          <h2 id="about-title">About me</h2>
+          <div>
+            <p class="about-lead">Hey, I’m Wilson Zhu.</p>
+            <p id="bio">I enjoy backend engineering, especially designing APIs and working with databases. I like
+              figuring out how to organize data and get it where it needs to go, whether I’m building a real-time
+              chat server or keeping track of inventory for a blood bank dashboard.</p>
+            <p>Outside of coding, I like trying new burger spots. Here are three I’d go back to.</p>
+          </div>
+        </div>
+        <div class="burger-heading" id="recommend">
+          <h3>My top 3 burger spots</h3>
+          <button type="button" class="ticket-trigger" aria-haspopup="dialog" aria-controls="guest-check"
+            aria-label="Recommend a restaurant" hidden>
+            <span class="ticket-icon" aria-hidden="true"></span>
+            <span class="ticket-hint" aria-hidden="true">Recommend a restaurant</span>
+          </button>
+        </div>
+        <ol class="burger-list" id="burger-list">
+          <li class="burger-pick"><span class="rank">01</span>
+            <div class="mini-burger" aria-hidden="true"><span class="ingredient base"></span><span
+                class="ingredient patty"></span><span class="ingredient lettuce"></span><span
+                class="ingredient bun"></span></div>
+            <div class="pick-info">
+              <h4>Burger pick 01</h4>
+              <p>Restaurant + city coming soon</p>
+              <p class="tasting-note">Saving this spot for a favorite.</p><span class="map-pending">Map link coming
+                soon</span>
+            </div>
+          </li>
+          <li class="burger-pick"><span class="rank">02</span>
+            <div class="mini-burger" aria-hidden="true"><span class="ingredient base"></span><span
+                class="ingredient patty"></span><span class="ingredient lettuce"></span><span
+                class="ingredient bun"></span></div>
+            <div class="pick-info">
+              <h4>Burger pick 02</h4>
+              <p>Restaurant + city coming soon</p>
+              <p class="tasting-note">Saving this spot for a favorite.</p><span class="map-pending">Map link coming
+                soon</span>
+            </div>
+          </li>
+          <li class="burger-pick"><span class="rank">03</span>
+            <div class="mini-burger" aria-hidden="true"><span class="ingredient base"></span><span
+                class="ingredient patty"></span><span class="ingredient lettuce"></span><span
+                class="ingredient bun"></span></div>
+            <div class="pick-info">
+              <h4>Burger pick 03</h4>
+              <p>Restaurant + city coming soon</p>
+              <p class="tasting-note">Saving this spot for a favorite.</p><span class="map-pending">Map link coming
+                soon</span>
+            </div>
+          </li>
+        </ol>
+        <dialog id="guest-check" aria-labelledby="ticket-title">
+          <div class="guest-check">
+            <div class="check-heading">
+              <h3 id="ticket-title">Recommend my next bite<span class="coral-period">.</span></h3>
+              <button type="button" class="close-ticket" aria-label="Close recommendation">&times;</button>
+            </div>
+            <form id="recommendation-form" method="post" action="/api/recommendations">
+              <label>Restaurant<input name="restaurant" required autofocus maxlength="100" placeholder="Your favorite spot"></label>
+              <label>City or neighborhood<input name="location" required maxlength="100" placeholder="Where can I find it?"></label>
+              <label>What should I order?<input name="dish" required maxlength="120" placeholder="The dish you go back for"></label>
+              <label>Why do you love it? (optional)<textarea name="note" rows="2" maxlength="500"></textarea></label>
+              <label>Your name (optional)<input name="name" maxlength="60" placeholder="Anonymous"></label>
+              <p role="alert"></p>
+              <button class="button primary" type="submit">Send to kitchen</button>
+            </form>
+            <div id="receipt" tabindex="-1" hidden>
+              <strong>Order received!</strong>
+              <p></p>
+              <button class="text-link" type="button">Recommend another spot</button>
+            </div>
+            <span class="ticket-perforation" aria-hidden="true"></span>
+          </div>
+        </dialog>
+      </div>
+    </section>
+    <section class="work-section section wrap" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <h2 id="work-title">Fresh off the grill<span class="coral-period">.</span></h2>
+        <p>Some of my work that I have done:</p>
+      </div>
+      <div id="projects">
+        <article class="project-placeholder">
+          <div class="project-visual"><span class="order-ticket"><small>FROM WILSON’S KITCHEN</small><strong>Next
+                up:<br>a fresh build.</strong><span class="ticket-line"></span><span>Project spotlight</span><span
+                class="ticket-perforation"></span></span></div>
+          <div class="project-copy"><span class="draft-label">Project placeholder</span>
+            <h3>A little something<br>is cooking.</h3>
+            <p>This space is reserved for a project I’ve built: the problem, the process, and what I learned along the
+              way.</p><a class="text-link" href="https://github.com/zw05" target="_blank"
+              rel="noopener noreferrer">Explore my GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="contact-section section wrap" id="contact" aria-labelledby="contact-title">
+      <div class="contact-copy">
+        <h2 id="contact-title">Let’s make<br>something good.</h2>
+        <p>Good ideas are better with good company.</p>
+        <div class="contact-links" id="contact-links">
+          <a class="button primary" href="https://github.com/zw05" target="_blank" rel="noopener noreferrer">
+            Find me on GitHub <span aria-hidden="true">↗</span></a>
+          <a class="button primary" id="contact-linkedin" href="https://www.linkedin.com/in/zw04/" target="_blank"
+            rel="noopener noreferrer">Find me on LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="closing-art">
+        <div class="mini-burger closing-burger" role="img" aria-label="A finished illustrated cheeseburger"><span
+            class="ingredient base"></span><span class="ingredient patty"></span><span
+            class="ingredient lettuce"></span><span class="ingredient bun"></span></div><span class="hand-note">that’s a
+          wrap. well, a bun.</span>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer wrap"><a class="wordmark" href="#home">Wilson Zhu</a>
+    <a class="text-link" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+  <noscript>
+    <p class="no-script">You can explore the whole page without JavaScript. Custom project and burger details load when
+      JavaScript is enabled.</p>
+  </noscript>
+</body>
+
+</html>
