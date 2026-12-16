@@ -1,0 +1,97 @@
+{
+  "name": "Wilson Zhu",
+  "focus": "Software engineering",
+  "githubUrl": "https://github.com/zw05",
+  "theme": "The Burger Shack",
+  "headline": "Hi, I’m Wilson Zhu.",
+  "bio": null,
+  "email": null,
+  "linkedinUrl": "https://www.linkedin.com/in/zw04/",
+  "resumeUrl": null,
+  "projects": [
+    {
+      "title": "Optical Practice EHR",
+      "description": "An electronic health record system for an optical practice. Staff can schedule a visit, document an eye exam, and use the finalized prescription to place an eyewear order.",
+      "contribution": "I built role-based permissions into the API so opticians can fill orders while clinicians manage exam notes. I also added an audit log that records who accessed or changed a patient chart.",
+      "stack": ["TypeScript", "Next.js", "NestJS", "PostgreSQL", "Prisma", "Azure"],
+      "privateSource": true
+    },
+    {
+      "title": "PawPal+ with Ask PawPal",
+      "description": "A pet-care planner built on a CodePath starter project. It schedules daily tasks by priority, explains what fits or gets skipped, and answers care questions with citations from curated guides and context from the owner’s saved pets and schedule.",
+      "stack": ["Python", "Streamlit", "Gemini", "BM25", "JSON"],
+      "sourceUrl": "https://github.com/zw05/ai110-module2show-pawpal-starter"
+    },
+    {
+      "title": "SwingLab",
+      "description": "Built at Hack Knight Fall 2026, a Major League Hacking (MLH) hackathon at Queens College, SwingLab reconstructs baseball swings in 3D from iPhone video and LiDAR. It scores swing mechanics against Driveline Baseball’s OpenBiomechanics data and uses Gemini to suggest drills based on the results.",
+      "contribution": "I built live swing recording from the iPhone and refined how the analysis distinguishes hits from misses.",
+      "stack": ["Python", "FastAPI", "MediaPipe", "OpenCV", "Three.js", "Gemini"],
+      "sourceUrl": "https://github.com/pogue242/swinglab/tree/func/scoring"
+    },
+    {
+      "title": "Network Scanner",
+      "description": "A Python command-line tool for discovering live hosts and open ports on a network. Combines ICMP host discovery, concurrent TCP scanning, and service detection, with JSON export for saving results.",
+      "stack": ["Python", "Scapy", "Sockets", "JSON"],
+      "sourceUrl": "https://github.com/zw05/network_scanner"
+    },
+    {
+      "title": "PopTalk",
+      "description": "A real-time chat application with a .NET MAUI client and an ASP.NET Core SignalR server. Shared data models and PostgreSQL connect the client and backend, with JWT authentication for chat connections.",
+      "stack": ["C#", ".NET MAUI", "ASP.NET Core", "SignalR", "Entity Framework Core", "PostgreSQL"],
+      "sourceUrl": "https://github.com/zw05/PopTalk"
+    },
+    {
+      "title": "Blood Bank Dashboard",
+      "description": "A full-stack demo for managing blood bank operations with sample data. Track donors, blood inventory and expiration dates, hospital requests, and donation drives through a React dashboard backed by Flask and MySQL.",
+      "stack": ["React", "Python", "Flask", "SQLAlchemy", "MySQL"],
+      "sourceUrl": "https://github.com/zw05/Blood-Bank-Dashboard"
+    },
+    {
+      "title": "Dataneers",
+      "description": "A datathon team project exploring New York City’s Automated Camera Enforcement program. An interactive map helps readers investigate camera violations, bus speeds, and crashes across routes with and without enforcement.",
+      "contribution": "I built the initial map with bus routes, camera-enforced routes, and the congestion pricing zone.",
+      "stack": ["Python", "JavaScript", "Mapbox GL JS", "GTFS"],
+      "sourceUrl": "https://github.com/MHC-Datathon/Dataneers",
+      "demoUrl": "https://mhc-datathon.github.io/Dataneers/ACE"
+    },
+    {
+      "title": "Pokeify",
+      "description": "Turn your Spotify listening habits into a Pokémon team. Sign in with Spotify, choose a trainer, and generate a team based on your top tracks, with an explanation for each Pokémon.",
+      "stack": ["React", "JavaScript", "Spotify API", "CSS"],
+      "sourceUrl": "https://github.com/zw05/Pokeify"
+    }
+  ],
+  "burgers": [
+    {
+      "rank": 1,
+      "placeholderLabel": "Burger pick 01",
+      "name": "Next Level Burger",
+      "restaurant": null,
+      "city": "Fort Greene, Brooklyn",
+      "tastingNote": "Plant-based burgers, fries, and dairy-free shakes from a counter inside Whole Foods.",
+      "image": null,
+      "googleMapsUrl": "https://maps.app.goo.gl/QacBZxNKxnMNsK7o9"
+    },
+    {
+      "rank": 2,
+      "placeholderLabel": "Burger pick 02",
+      "name": "7th Street Burger",
+      "restaurant": null,
+      "city": "East Village, Manhattan",
+      "tastingNote": "The original shop serves smash cheeseburgers with grilled onions, pickles, and house sauce.",
+      "image": null,
+      "googleMapsUrl": "https://maps.app.goo.gl/LaZCRJdqyhXMx7Ez9"
+    },
+    {
+      "rank": 3,
+      "placeholderLabel": "Burger pick 03",
+      "name": "In-N-Out Burger",
+      "restaurant": null,
+      "city": "Las Vegas, NV",
+      "tastingNote": "The West Sahara location serves the classic lineup of made-to-order burgers, fries, and shakes.",
+      "image": null,
+      "googleMapsUrl": "https://maps.app.goo.gl/Uak9gPj3kTnuFEns6"
+    }
+  ]
+}
