@@ -83,7 +83,7 @@ function renderProjects(projects) {
     const links = node('div', 'project-links');
     if (project.privateSource) links.append(node('span', 'draft-label', 'Private repository'));
     else if (webUrl(project.sourceUrl)) links.append(externalLink('Source code', webUrl(project.sourceUrl)));
-    if (webUrl(project.demoUrl)) links.append(externalLink('Live project', webUrl(project.demoUrl)));
+    if (webUrl(project.demoUrl)) links.append(externalLink(project.demoLabel || 'Live project', webUrl(project.demoUrl)));
     article.append(links);
     return article;
   });
