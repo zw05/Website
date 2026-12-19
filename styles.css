@@ -212,15 +212,20 @@
 .burger-heading {
   display: flex;
   align-items: center;
-  gap: 18px;
+  flex-wrap: wrap;
+  gap: 16px 22px;
 }
-.ticket-trigger {
-  position: relative;
-  flex: none;
-  width: 52px;
-  height: 52px;
+.ticket-trigger:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  max-width: 100%;
+  min-height: 52px;
+  padding: 10px 20px;
+  font: 700 16px/1.25 var(--body);
   border: 2px solid var(--ink);
-  border-radius: 50%;
+  border-radius: 999px;
   background: var(--bun);
   color: var(--ink);
   box-shadow: 2px 3px var(--ink);
@@ -230,7 +235,7 @@
   display: block;
   width: 21px;
   height: 26px;
-  margin: auto;
+  flex: none;
   border: 2px solid;
   border-radius: 3px;
   background: #fffaf0;
@@ -256,20 +261,14 @@
   font: bold 17px/17px var(--body);
   transform: rotate(12deg);
 }
-.ticket-hint {
-  position: absolute;
-  bottom: calc(100% + 10px);
-  right: -8px;
-  white-space: nowrap;
-  color: white;
-  background: var(--ink);
-  padding: 8px 12px;
-  border-radius: 8px;
-  font: 600 14px var(--body);
-  visibility: hidden;
+.ticket-trigger:hover {
+  transform: translate(-1px, -2px);
+  box-shadow: 4px 6px var(--ink);
 }
-.ticket-trigger:focus-visible .ticket-hint,
-.ticket-trigger:hover .ticket-hint { visibility: visible; }
+.ticket-trigger:active {
+  transform: translate(1px, 2px);
+  box-shadow: 1px 1px var(--ink);
+}
 html:has(#guest-check[open]) { overflow: hidden; }
 #guest-check {
   width: min(460px, 92vw);
