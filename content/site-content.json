@@ -10,6 +10,15 @@
   "resumeUrl": null,
   "projects": [
     {
+      "title": "NewtonAI — AI-Powered Learning Platform",
+      "description": "A desktop AI study companion that connects to Canvas and Google Classroom to turn coursework and syllabi into personalized study plans. Students can work through problems step by step using code execution, symbolic math, and web search.",
+      "contribution": "I helped design the system architecture and move the platform from Firebase to self-hosted microservices. My work focused on integrating backend services, deploying them with Docker, and isolating code execution from the main application.",
+      "stack": ["Python", "FastAPI", "PostgreSQL", "Docker", "Caddy", "React", "TypeScript", "Tauri"],
+      "sourceUrl": "https://github.com/SRock44/Newton2",
+      "demoUrl": "https://zw05.github.io/Newton2-Site/",
+      "demoLabel": "GitHub Pages"
+    },
+    {
       "title": "Optical Practice EHR",
       "description": "An electronic health record system for an optical practice. Staff can schedule a visit, document an eye exam, and use the finalized prescription to place an eyewear order.",
       "contribution": "I built role-based permissions into the API so opticians can fill orders while clinicians manage exam notes. I also added an audit log that records who accessed or changed a patient chart.",
