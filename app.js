@@ -158,7 +158,10 @@ form.addEventListener('submit', async event => {
     bell.resume().catch(() => {});
   } catch { /* A visual receipt works when audio is unavailable. */ }
   ticketId ??= crypto.randomUUID();
-  const entry = Object.fromEntries(new FormData(form));
+  const number = String(parseInt(ticketId.slice(0, 8), 16) % 10000).padStart(4, '0');
+  const entry = new FormData(form);
+  entry.set('ticketId', ticketId);
+  entry.set('subject', 'Burger Shack recommendation #' + number);
   ticketFields.forEach(field => { field.readOnly = true; });
   submit.disabled = true;
   submit.textContent = 'Sending…';
@@ -166,8 +169,9 @@ form.addEventListener('submit', async event => {
   try {
     const response = await fetch(form.action, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ ...entry, ticketId }),
+      headers: { Accept: 'application/json' },
+      body: entry,
+      redirect: 'error',
       signal: AbortSignal.timeout(12000)
     });
     if (response.status === 429) {
@@ -175,14 +179,12 @@ form.addEventListener('submit', async event => {
       return;
     }
     if (!response.ok) throw new Error('Submission failed');
-    const { number } = await response.json();
-    if (!Number.isInteger(number)) throw new Error('Missing ticket number');
     receipt.querySelector('p').textContent =
-      `Ticket #${String(number).padStart(4, '0')} · Thanks for recommending ${entry.dish.trim()} at ${entry.restaurant.trim()}!`;
+      `Ticket #${number} · Thanks for recommending ${entry.get('dish').trim()} at ${entry.get('restaurant').trim()}!`;
     form.hidden = true;
     receipt.hidden = false;
     receipt.focus();
-    ringBell();
+    try { ringBell(); } catch { /* The receipt already confirms delivery. */ }
   } catch {
     errorMessage.textContent = 'Couldn’t confirm your order. Your details are still here. Please try again.';
   } finally {
